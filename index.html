@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lamloumi Store | T-shirts et hoodies personnalisés en Tunisie</title>
 <meta name="description" content="Lamloumi Store : T-shirts et hoodies personnalisés en Tunisie. Crée ton propre design (texte, couleurs, dessin) et commande directement sur WhatsApp. Prix à partir de 30 DT.">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QPYFW0LT7K"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-QPYFW0LT7K");</script>
 <link rel="canonical" href="https://lamloumistore.github.io/Lamloumi-Store/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
@@ -227,6 +229,7 @@ $("send").addEventListener("click",()=>{
  wa.href="https://wa.me/21626787913?text="+encodeURIComponent(m.join("\n"));
  wa.textContent=F[L].open;
  wa.style.display="block";
+ if(window.gtag)gtag("event","whatsapp_order",{value:x.p*q,currency:"TND"});
  wa.click();
 });
 </script>
